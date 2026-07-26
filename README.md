@@ -1,19 +1,19 @@
 
 
-# 🛡️ Phish-Chaser: Multi-Modal Threat Intelligence System
+# Phish-Chaser: Multi-Modal Threat Intelligence System
 <img width="1777" height="1032" alt="3ef90877-d473-46f9-bb6f-b1c0b6703946" src="https://github.com/user-attachments/assets/5149d0b7-cdcb-4a25-9ba1-597b1e581b3f" />
 <img width="1752" height="712" alt="3dca4e49-4461-48ab-9927-ce3565caf235" src="https://github.com/user-attachments/assets/b479da74-2bf6-4c75-8be5-5066fa40fb72" /><img width="1780" height="747" alt="056c530b-8815-48f8-ace2-5b30a7bbd533" src="https://github.com/user-attachments/assets/f206babb-cbd3-4454-abd8-fcb618ad3ed3" />
 
 
 
-## 📖 Overview
+##  Overview
 **Phish-Chaser** is an advanced, end-to-end threat intelligence web application designed to detect and block zero-day phishing attacks. Traditional phishing detectors rely solely on blacklists or basic URL analysis, which fail against modern "contextless" attacks (e.g., disposable, random URLs hosting stolen brand logos). 
 
 This project solves that vulnerability by utilizing a **Multi-Modal "Defense in Depth" Architecture**:
 1. **Lexical Engine (Machine Learning):** Analyzes the mathematical structure of the URL using an Ensemble of XGBoost and Random Forest models.
 2. **Vision Engine (Deep Learning):** Uses Optical Character Recognition (OCR) on webpage screenshots to extract brand telemetry, catching visual impersonations on unauthorized domains.
 
-## ✨ Core Features
+##  Core Features
 * **Zero-Day Detection:** Identifies malicious credential-harvesting sites before they appear on any security database by catching the visual "lie" of stolen logos.
 * **Real-Time SOC Dashboard:** Built with Streamlit and Plotly, featuring a dynamic Master Threat Gauge and live historical scan metrics.
 * **Data Normalization Engine:** Includes custom regex and URL parsers that dynamically strip benign prefixes (like `www.`) to prevent training bias and false positives.
@@ -22,7 +22,7 @@ This project solves that vulnerability by utilizing a **Multi-Modal "Defense in 
 ---
 
 
-## 🛠️ Tech Stack
+##  Tech Stack
 * **Frontend/UI:** Streamlit, Plotly
 * **Machine Learning:** XGBoost, Scikit-Learn (Random Forest), Joblib
 * **Computer Vision:** EasyOCR (PyTorch)
@@ -30,7 +30,7 @@ This project solves that vulnerability by utilizing a **Multi-Modal "Defense in 
 
 ---
 
-## 🧠 How It Works: The Pipeline
+##  How It Works: The Pipeline
 1. **Input:** The user provides a suspicious URL and uploads a screenshot of the target landing page.
 2. **Lexical Extraction:** The backend mathematically deconstructs the URL into 28 discrete features (e.g., character frequency, subdomain count, hyphens, entropy).
 3. **ML Classification:** The features are evaluated by pre-trained XGBoost and Random Forest models to determine a baseline structural risk score.
@@ -40,7 +40,7 @@ This project solves that vulnerability by utilizing a **Multi-Modal "Defense in 
 
 ---
 
-## 📊 Explainable AI & Feature Importance
+##  Explainable AI & Feature Importance
 To ensure our machine learning models are transparent, we analyzed the feature importance of both the XGBoost and Random Forest classifiers.
 
 **Key Insights:**
@@ -55,7 +55,7 @@ To ensure our machine learning models are transparent, we analyzed the feature i
 ![Random Forest Chart](module1/random_forest/rf_feature_importance.png)
 ---
 
-## 🚀 Installation & Setup
+##  Installation & Setup
 
 ### Prerequisites
 Ensure you have Python 3.8+ installed. 
@@ -130,7 +130,7 @@ streamlit run app.py
 
 ---
 
-## 🎯 Future Enhancements
+## Future Enhancements
 
 * **Automated Screenshotting:** Integrate Selenium or Playwright to automatically capture the webpage screenshot in the background using just the URL.
 * **Advanced NLP:** Implement BERT to analyze the natural language of the scraped webpage text for urgent/threatening language common in social engineering.
