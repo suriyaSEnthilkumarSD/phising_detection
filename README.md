@@ -1,6 +1,9 @@
 
+
 # 🛡️ Phish-Chaser: Multi-Modal Threat Intelligence System
 <img width="1777" height="1032" alt="3ef90877-d473-46f9-bb6f-b1c0b6703946" src="https://github.com/user-attachments/assets/5149d0b7-cdcb-4a25-9ba1-597b1e581b3f" />
+<img width="1752" height="712" alt="3dca4e49-4461-48ab-9927-ce3565caf235" src="https://github.com/user-attachments/assets/b479da74-2bf6-4c75-8be5-5066fa40fb72" /><img width="1780" height="747" alt="056c530b-8815-48f8-ace2-5b30a7bbd533" src="https://github.com/user-attachments/assets/f206babb-cbd3-4454-abd8-fcb618ad3ed3" />
+
 
 
 ## 📖 Overview
