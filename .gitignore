@@ -1,0 +1,44 @@
+# -----------------------------
+# 1. Python Environment & Cache
+# -----------------------------
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+env.bak/
+venv.bak/
+
+# -----------------------------
+# 5. OS Generated Files
+# -----------------------------
+.DS_Store
+Thumbs.db
+
+
+# -----------------------------
+# 3. Dynamic Application Logs
+# -----------------------------
+# This file changes every time you scan, which would cause endless Git conflicts!
+threat_log.csv
+
+
+-----------------------------
+# 4. Experimental / Unused Code
+# -----------------------------
+# Unused image-matching models (SIFT/MobileNet) and backup scripts
+brand/
+ocr_chaser_org.py
+
+
+# -----------------------------
+# 2. Datasets & Raw Data
+# -----------------------------
+# GitHub blocks pushes over 100MB. Do not track raw data.
+datasets/
+conference_features.csv
+real_raw_urls.csv
+*.csv
